@@ -1,0 +1,31 @@
+DiReCTcare - START HERE
+
+Purana server Ctrl+C se band karo. Nayi ZIP extract karo.
+DiReCT folder kholo, address bar mein cmd likho aur Enter dabao.
+
+py -3 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe app.py
+
+Chrome/Edge mein http://localhost:8765 kholo.
+Patient ka naam TYPE karo, phir Start my check-in dabao.
+Sawal khud bolegi; sawal ke baad mic khud on hoga.
+Jawab ke baad 3 second chup raho.
+
+STAFF ACCESS:
+Staff workspace kholo. Pehli baar private access code do baar likh kar
+Create staff access dabao. Code kam az kam 8 characters ho.
+Baad mein isi code se workspace unlock hoga.
+
+DOCTORS:
+Unlock ke baad Add doctor + ya Edit profile & hours use karo.
+Speciality, days aur hours set karo; hours confirm karke Save karo.
+Tab patient ko Scheduled now / Next hours dikhengi.
+Doctor select karna preference hai; reception actual time confirm karegi.
+
+REPORT:
+Patient name, alag patient ID aur visit reference report mein honge.
+Last note ki cleaned wording check karo; original words bhi saath rehte hain.
+Save ke baad doctor-choice tiles aayengi aur preference PDF mein save hogi.
+
+PDF doctor review ke liye preliminary assessment hai, final diagnosis nahi.

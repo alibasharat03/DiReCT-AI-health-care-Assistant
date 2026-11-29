@@ -1,0 +1,233 @@
+{
+  "version": "1.0",
+  "reviewed": "2026-10-28",
+  "features": {
+    "headache": [
+      "headache",
+      "head pain"
+    ],
+    "unilateral": [
+      "one side",
+      "one-sided",
+      "unilateral"
+    ],
+    "throbbing": [
+      "throbbing",
+      "pulsating"
+    ],
+    "nausea": [
+      "nausea",
+      "nauseous",
+      "feeling sick"
+    ],
+    "photophobia": [
+      "light sensitivity",
+      "sensitive to light",
+      "light hurts"
+    ],
+    "band_pressure": [
+      "tight band",
+      "band-like",
+      "pressing",
+      "pressure around my head"
+    ],
+    "bilateral": [
+      "both sides",
+      "bilateral"
+    ],
+    "cough": [
+      "cough",
+      "coughing"
+    ],
+    "fever": [
+      "fever",
+      "feverish",
+      "high temperature"
+    ],
+    "sputum": [
+      "sputum",
+      "phlegm"
+    ],
+    "dyspnea": [
+      "shortness of breath",
+      "short of breath",
+      "breathless",
+      "breathlessness"
+    ],
+    "pleuritic_pain": [
+      "pain when breathing",
+      "pain on breathing"
+    ],
+    "wheeze": [
+      "wheeze",
+      "wheezing"
+    ],
+    "chest_tightness": [
+      "chest tightness",
+      "tight chest",
+      "chest feels tight"
+    ],
+    "trigger": [
+      "exercise",
+      "cold air",
+      "dust"
+    ],
+    "dysuria": [
+      "burning urination",
+      "burning when i pee",
+      "pain when urinating",
+      "dysuria"
+    ],
+    "frequency": [
+      "frequent urination",
+      "peeing more often",
+      "urinary frequency"
+    ],
+    "suprapubic_pain": [
+      "lower abdominal pain",
+      "suprapubic pain"
+    ],
+    "myalgia": [
+      "body aches",
+      "muscle aches",
+      "aching muscles"
+    ],
+    "fatigue": [
+      "fatigue",
+      "exhausted",
+      "very tired"
+    ],
+    "sudden_onset": [
+      "sudden onset",
+      "started suddenly"
+    ],
+    "thunderclap": [
+      "worst headache",
+      "thunderclap",
+      "sudden severe headache"
+    ],
+    "severe_dyspnea": [
+      "cannot breathe",
+      "unable to breathe",
+      "severe difficulty breathing",
+      "gasping"
+    ],
+    "confusion": [
+      "confusion",
+      "confused"
+    ],
+    "weakness": [
+      "one-sided weakness",
+      "weakness in one arm",
+      "facial droop"
+    ],
+    "chest_pain": [
+      "chest pain",
+      "chest pressure",
+      "pain in chest",
+      "pain in my chest",
+      "pain in the chest"
+    ],
+    "hemoptysis": [
+      "coughing blood",
+      "coughing up blood"
+    ],
+    "cyanosis": [
+      "blue lips",
+      "blue skin"
+    ]
+  },
+  "questions": {
+    "headache": "Have you had a headache?",
+    "unilateral": "Is the head pain on one side?",
+    "throbbing": "Is the head pain throbbing or pulsating?",
+    "nausea": "Have you felt nauseous?",
+    "photophobia": "Are you unusually sensitive to light?",
+    "band_pressure": "Does the head pain feel like a tight band?",
+    "bilateral": "Is the head pain on both sides?",
+    "cough": "Have you been coughing?",
+    "fever": "Have you had a fever or measured a high temperature?",
+    "sputum": "Are you coughing up phlegm?",
+    "dyspnea": "Have you felt short of breath?",
+    "pleuritic_pain": "Do you have pain when breathing?",
+    "wheeze": "Have you noticed wheezing?",
+    "chest_tightness": "Does your chest feel tight?",
+    "trigger": "Are symptoms triggered by exercise, dust or cold air?",
+    "dysuria": "Do you have burning or pain when urinating?",
+    "frequency": "Are you peeing more often than usual?",
+    "suprapubic_pain": "Do you have lower abdominal pain?",
+    "myalgia": "Have you had muscle or body aches?",
+    "fatigue": "Have you felt unusually tired?",
+    "sudden_onset": "Did the symptoms start suddenly?"
+  },
+  "conditions": [
+    {
+      "id": "migraine",
+      "name": "Migraine",
+      "weights": {
+        "headache": 1,
+        "unilateral": 2,
+        "throbbing": 3,
+        "nausea": 2,
+        "photophobia": 3
+      },
+      "source": "https://www.nhs.uk/conditions/migraine/"
+    },
+    {
+      "id": "tension",
+      "name": "Tension-type headache",
+      "weights": {
+        "headache": 1,
+        "band_pressure": 4,
+        "bilateral": 3
+      },
+      "source": "https://www.nhs.uk/conditions/tension-headaches/"
+    },
+    {
+      "id": "pneumonia",
+      "name": "Pneumonia",
+      "weights": {
+        "cough": 1,
+        "fever": 2,
+        "sputum": 3,
+        "dyspnea": 1,
+        "pleuritic_pain": 3
+      },
+      "source": "https://www.nhs.uk/conditions/pneumonia/"
+    },
+    {
+      "id": "asthma",
+      "name": "Asthma pattern",
+      "weights": {
+        "cough": 1,
+        "dyspnea": 2,
+        "wheeze": 4,
+        "chest_tightness": 3,
+        "trigger": 2
+      },
+      "source": "https://www.nhs.uk/conditions/asthma/"
+    },
+    {
+      "id": "uti",
+      "name": "Lower urinary tract infection",
+      "weights": {
+        "dysuria": 4,
+        "frequency": 3,
+        "suprapubic_pain": 2
+      },
+      "source": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+    },
+    {
+      "id": "influenza",
+      "name": "Influenza-like illness",
+      "weights": {
+        "cough": 1,
+        "fever": 2,
+        "myalgia": 4,
+        "fatigue": 2,
+        "sudden_onset": 1
+      },
+      "source": "https://www.nhs.uk/conditions/flu/"
+    }
+  ]
+}

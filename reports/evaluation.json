@@ -1,0 +1,99 @@
+{
+  "dataset": "10 hand-authored synthetic examples; designed with the lexicon; NOT held-out or clinical validation.",
+  "n": 10,
+  "top1": 1.0,
+  "top3": 1.0,
+  "all_spans_traceable": true,
+  "cases": [
+    {
+      "id": "M01",
+      "expected": "migraine",
+      "predicted": "migraine",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 3.873
+    },
+    {
+      "id": "T01",
+      "expected": "tension",
+      "predicted": "tension",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.579
+    },
+    {
+      "id": "P01",
+      "expected": "pneumonia",
+      "predicted": "pneumonia",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.451
+    },
+    {
+      "id": "A01",
+      "expected": "asthma",
+      "predicted": "asthma",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.589
+    },
+    {
+      "id": "U01",
+      "expected": "uti",
+      "predicted": "uti",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.377
+    },
+    {
+      "id": "F01",
+      "expected": "influenza",
+      "predicted": "influenza",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.541
+    },
+    {
+      "id": "M02",
+      "expected": "migraine",
+      "predicted": "migraine",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.428
+    },
+    {
+      "id": "P02",
+      "expected": "pneumonia",
+      "predicted": "pneumonia",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.435
+    },
+    {
+      "id": "A02",
+      "expected": "asthma",
+      "predicted": "asthma",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.508
+    },
+    {
+      "id": "U02",
+      "expected": "uti",
+      "predicted": "uti",
+      "top1": true,
+      "top3": true,
+      "traceable": true,
+      "latency_ms": 0.353
+    }
+  ]
+}

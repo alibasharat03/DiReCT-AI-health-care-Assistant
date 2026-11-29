@@ -1,0 +1,92 @@
+[
+  {
+    "id": "M01",
+    "expected": "migraine",
+    "turns": [
+      "I have a headache on one side.",
+      "It is throbbing and light hurts. I feel nauseous."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "T01",
+    "expected": "tension",
+    "turns": [
+      "I have a headache on both sides.",
+      "It feels like a tight band. I have no nausea."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "P01",
+    "expected": "pneumonia",
+    "turns": [
+      "I have a cough and a fever.",
+      "There is phlegm and pain when breathing."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "A01",
+    "expected": "asthma",
+    "turns": [
+      "My chest feels tight and I am short of breath.",
+      "I have wheezing after exercise. I have no fever."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "U01",
+    "expected": "uti",
+    "turns": [
+      "There is burning when I pee.",
+      "I have frequent urination and lower abdominal pain."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "F01",
+    "expected": "influenza",
+    "turns": [
+      "I have a fever and a cough.",
+      "I have body aches and feel exhausted. It started suddenly."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "M02",
+    "expected": "migraine",
+    "turns": [
+      "I have a headache with throbbing.",
+      "I have light sensitivity and nausea."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "P02",
+    "expected": "pneumonia",
+    "turns": [
+      "I have a fever, phlegm and cough.",
+      "I have pain on breathing and breathlessness."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "A02",
+    "expected": "asthma",
+    "turns": [
+      "I have wheezing and a tight chest.",
+      "Cold air makes it worse. I have no fever."
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "U02",
+    "expected": "uti",
+    "turns": [
+      "I have dysuria and urinary frequency.",
+      "There is suprapubic pain."
+    ],
+    "synthetic": true
+  }
+]
